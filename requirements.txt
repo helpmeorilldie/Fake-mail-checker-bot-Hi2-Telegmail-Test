@@ -1,0 +1,10 @@
+python-telegram-bot
+colorama
+Flask
+dotenv
+requests[socks]
+curl_cffi
+telebot
+requests>=2.31
+dnspython>=2.4
+qrcode[pil]>=7.4
